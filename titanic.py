@@ -11,7 +11,7 @@ DATA_FILE = Path(__file__).resolve().parent / "titanic_clean.csv"
 FEATURES = ["pclass", "sex", "age", "sibsp", "parch", "fare", "embarked"]
 
 st.set_page_config(page_title="Titanic 生存預測", page_icon="🚢")
-st.title("🚢 Titanic 生存預測")
+st.title("🚢 Titanic 生存預測6666")
 st.write("輸入乘客資料，使用隨機森林模型預測生存結果。")
 
 if not DATA_FILE.exists():
